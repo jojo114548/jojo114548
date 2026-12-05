@@ -36,41 +36,7 @@ Busco uma oportunidade de estágio em Desenvolvimento onde eu possa aprender com
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" height="80" alt="Figma" />
 </div>
 
-<h1 align="left">Minhas Estatísticas no GitHub 📈</h1>
 
-
-<div align="center"  style="height="100%;">
-  
-  <img height="140" src="https://github-readme-stats.vercel.app/api?username=jojo114548&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jojo114548&layout=compact&theme=default" alt="Top Languages"/>
-</div>
-
-
-<h1 align="left">Me encontre aqui! 😉</h1>
-
-
-
-
-<div align="left">
-  
-  <a href="https://www.linkedin.com/in/josiane-ara%C3%BAjo-650629375/" target="_blank">
-    <img src="https://camo.githubusercontent.com/8c0692475a5bfc1d9e7361074bdb648e567cae7b5b40ffd32adae31180b0d7b6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d3030373742353f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465" height="80" alt="linkedin logo"  />
-  </a>
- 
-  <a href="https://wa.me/5582987308704" target="_blank">
-    <img src="https://camo.githubusercontent.com/904b9a232fa355dadbfaf51b241395f305f1e0110cb2967df18d2daf875faeec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f57686174734170702d3235443336363f7374796c653d666f722d7468652d6261646765266c6f676f3d7768617473617070266c6f676f436f6c6f723d7768697465" height="80" alt="whatsapp logo"  />
-  </a>
- 
-   <a href="mailto:josianelourenco2000@gmail.com" target="_blank"> 
-    <img src="https://camo.githubusercontent.com/e5cfad4cbb1e023463333923b069b81749d94e8ff5722f851c7bb01d65bb0e95/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f476d61696c2d4431343833363f7374796c653d666f722d7468652d6261646765266c6f676f3d676d61696c266c6f676f436f6c6f723d7768697465" height="80" alt="gmail logo"  />
-  </a>
-</div>
-
-
-
-<div align="center">
-  <img height="200" src="https://blog.formacao.dev/content/images/size/w600/format/webp/2024/01/GitHub.png"  />
-</div>
 
 
 
