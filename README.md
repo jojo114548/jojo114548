@@ -8,7 +8,7 @@
 
 </div>
 
----
+
 
 ##  Sobre mim
 
@@ -24,7 +24,7 @@ Antes da tecnologia, construí minha experiência profissional na **Almaviva do 
 
  **Meu objetivo:** conquistar uma oportunidade de estágio em Desenvolvimento Web, nas áreas Front-end, Back-end ou Full Stack, para aplicar meus conhecimentos, aprender com profissionais experientes e evoluir continuamente.
 
----
+
 
 ##  Tecnologias e ferramentas
 
@@ -75,7 +75,7 @@ Antes da tecnologia, construí minha experiência profissional na **Almaviva do 
 
 </div>
 
----
+
 
 ##  Entre em contato
 
@@ -95,7 +95,7 @@ Antes da tecnologia, construí minha experiência profissional na **Almaviva do 
 
 </div>
 
----
+
 
 <div align="center">
 
