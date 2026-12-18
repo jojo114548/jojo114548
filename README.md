@@ -1,6 +1,6 @@
  <div align="center">
 
-  <h1>Olá! Eu sou Josiane Araújo 👋</h1>
+  <h1>Olá! Eu sou Josiane Araújo </h1>
 
   <h3>Desenvolvedora Web em formação | Ciência da Computação</h3>
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 👩‍💻 Sobre mim
+##  Sobre mim
 
 Sou **Josiane Araújo**, estudante de **Bacharelado em Ciência da Computação na UNINASSAU** e formada como **Técnica em Informática para Internet pelo SENAI/AL**.
 
@@ -22,11 +22,11 @@ Atualmente, desenvolvo projetos que envolvem autenticação, operações CRUD, a
 
 Antes da tecnologia, construí minha experiência profissional na **Almaviva do Brasil**, onde atuo como Representante de Atendimento há mais de 5 anos. Essa experiência contribuiu para o desenvolvimento de habilidades como comunicação, organização, resolução de problemas e trabalho em equipe.
 
-🎯 **Meu objetivo:** conquistar uma oportunidade de estágio em Desenvolvimento Web, nas áreas Front-end, Back-end ou Full Stack, para aplicar meus conhecimentos, aprender com profissionais experientes e evoluir continuamente.
+ **Meu objetivo:** conquistar uma oportunidade de estágio em Desenvolvimento Web, nas áreas Front-end, Back-end ou Full Stack, para aplicar meus conhecimentos, aprender com profissionais experientes e evoluir continuamente.
 
 ---
 
-## 💻 Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 ### Front-end
 
@@ -63,31 +63,9 @@ Antes da tecnologia, construí minha experiência profissional na **Almaviva do 
 - Testes de aplicações com Cypress.
 - Visualização de dados com Chart.js e D3.js.
 
----
 
-## 🚀 Projetos em destaque
 
-### [Omnora — Sistema de Agendamentos](https://github.com/jojo114548/Omnora)
-
-Sistema web desenvolvido com Python e Flask para gerenciamento de ambientes, equipamentos, eventos e agendamentos.
-
-**Tecnologias:** Python, Flask, PostgreSQL, JavaScript, HTML, CSS e Jinja2.
-
-### [API-Clima](https://github.com/jojo114548/API-CLIMA)
-
-Projeto de integração com API REST para consulta e apresentação de informações meteorológicas de diferentes cidades.
-
-**Tecnologias:** JavaScript, HTML, CSS e API REST.
-
-### Biblioteca Virtual
-
-Projeto web em desenvolvimento para gerenciamento de livros, usuários, empréstimos e favoritos, com funcionalidades específicas para administradores e leitores.
-
-**Tecnologias:** Python, Flask, PostgreSQL, HTML, CSS e JavaScript.
-
----
-
-## 📊 Estatísticas do GitHub
+##  Estatísticas do GitHub
 
 <div align="center">
 
@@ -99,7 +77,7 @@ Projeto web em desenvolvimento para gerenciamento de livros, usuários, emprést
 
 ---
 
-## 📫 Entre em contato
+##  Entre em contato
 
 <div align="center">
 
